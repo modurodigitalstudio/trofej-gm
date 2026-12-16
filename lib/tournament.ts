@@ -2,6 +2,8 @@ export type Division = "junior" | "senior";
 export type Team = { id:string; division:Division; name:string; group_name:string|null; points_adjustment:number; created_at:string };
 export type Match = { id:string; division:Division; stage:string; group_name:string|null; home_team_id:string|null; away_team_id:string|null; home_score:number|null; away_score:number|null; match_date:string|null; venue:string|null; round_order:number; created_at:string };
 export type Settings = { id:number; division:Division; title:string; event_date:string|null; venue:string; format:number; status:string; description:string; qualification_per_group:number; updated_at?:string };
+export type Player = { id:string; division:Division; team_id:string; name:string; shirt_number:number|null; created_at:string };
+export type PlayerGoal = { id:string; division:Division; match_id:string; player_id:string; goal_count:number; created_at:string };
 export type Standing = Team & { played:number; wins:number; draws:number; losses:number; gf:number; ga:number; gd:number; points:number };
 export function groupSizes(n:number):number[] {
  const map:Record<number,number[]>={6:[3,3],7:[4,3],8:[4,4],9:[3,3,3],10:[5,5],11:[4,4,3],12:[4,4,4],13:[4,3,3,3],14:[4,4,3,3],15:[3,3,3,3,3],16:[4,4,4,4]};
