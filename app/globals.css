@@ -16,3 +16,42 @@
 @media(max-width:760px){.admin-layout{grid-template-columns:1fr!important;display:block!important}.sidebar{position:sticky;top:0;z-index:10;display:flex!important;overflow-x:auto;gap:7px;padding:8px;margin:0 -13px 14px;background:#071025;border-bottom:1px solid #263758}.sidebar button{white-space:nowrap;flex:none;padding:10px 12px!important;font-size:11px}.admin-content{min-width:0}.admin-content .card{padding:14px}.admin-content .form-row{flex-wrap:wrap;gap:9px}.admin-content .form-row>.field{flex:1 1 140px;min-width:0}.admin-content input,.admin-content select,.admin-content textarea{min-height:44px;font-size:16px}.admin-content .btn,.admin-content .small-btn{min-height:42px}.admin-content .goal-add-row{display:grid;grid-template-columns:1fr}.admin-content .goal-add-row select{min-width:0}.admin-content .match-admin-list .form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.admin-content .match-admin-list .field{min-width:0}.admin-content .match-admin-list input,.admin-content .match-admin-list select{width:100%}.admin-content .goal-match-card{padding:10px}.team-form{margin-top:5px}.knockout-tree{grid-template-columns:1fr}.knockout-round{padding-bottom:4px}.poll-grid{grid-template-columns:1fr}.visitor-stats{grid-template-columns:1fr}.entry-options{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.entry-options button{padding:16px 8px}.entry-options button span{font-size:15px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.scorers-table{min-width:440px}}
 @media(max-width:420px){.division-switch button{font-size:10px;padding:12px 7px}.admin-division{margin:14px 0}.admin-content .section-head{align-items:flex-start}.admin-content .section-head h2{font-size:15px}.entry-hero{min-height:80vh}.topbar{align-items:flex-start}.brand-name{font-size:14px}}
 .form-legend{margin:8px 0;color:#8e9fbd;font-size:9px}.form-legend b{color:var(--accent2)}
+/* Mobile admin: compact controls, wrapping text, and no horizontal overflow. */
+@media(max-width:760px){
+ html,body{max-width:100%;overflow-x:hidden}
+ .admin-content,.admin-content *{min-width:0}
+ .admin-content{width:100%;overflow:hidden}
+ .admin-content .card{padding:12px;border-radius:13px}
+ .admin-content .section-head{gap:8px;align-items:flex-start}
+ .admin-content .section-head h2,.admin-content h2{font-size:15px;line-height:1.3;overflow-wrap:anywhere}
+ .admin-content p{font-size:11px;line-height:1.5}
+ .admin-content .field{gap:4px;margin:5px 0}
+ .admin-content .field label{font-size:10px;line-height:1.3;overflow-wrap:anywhere}
+ .admin-content input,.admin-content select,.admin-content textarea{box-sizing:border-box;width:100%;max-width:100%;min-height:40px;padding:8px 9px;font-size:14px;line-height:1.25}
+ .admin-content .form-row{gap:7px}
+ .admin-content .match-admin-list{overflow:visible;gap:9px}
+ .admin-content .match-admin-list .bracket-match{padding:9px;overflow:hidden}
+ .admin-content .match-admin-list .form-row:not(.match-admin-title){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .admin-content .match-admin-list .bracket-match>.form-row:nth-child(3){grid-template-columns:minmax(0,1fr)}
+ .admin-content .match-admin-title{display:flex;justify-content:space-between;align-items:center;gap:7px}
+ .admin-content .match-admin-title b{font-size:11px;overflow-wrap:anywhere}
+ .admin-content .score-field{min-width:0}
+ .admin-content .btn,.admin-content .small-btn{min-height:38px;padding:8px 10px;font-size:11px;white-space:normal}
+ .admin-content .admin-table{min-width:560px}
+ .admin-content .table-scroll{max-width:100%;overflow-x:auto}
+ .admin-content .goal-match-head{gap:5px}
+ .admin-content .goal-entry{font-size:10px;flex-wrap:wrap}
+ .admin-content .sidebar button{font-size:10px;padding:8px 10px!important}
+ .admin-content .stats{gap:7px}
+ .admin-content .stat{padding:10px}
+ .admin-content .stat strong{font-size:22px}
+ .admin-content .stat span{font-size:9px;line-height:1.35}
+}
+@media(max-width:420px){
+ .shell{padding-left:10px;padding-right:10px}
+ .admin-content .card{padding:10px}
+ .admin-content .match-admin-list .bracket-match>.form-row:nth-child(2){grid-template-columns:minmax(0,1fr) minmax(65px,.55fr)}
+ .sidebar{margin-left:-10px;margin-right:-10px}
+ .admin-content input,.admin-content select,.admin-content textarea{font-size:13px;min-height:38px}
+}
+@media(max-width:760px){.admin-content .tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px}.admin-content .tabs button{flex:none;white-space:nowrap;padding:8px 10px;font-size:10px}.admin-content .field input[type="datetime-local"]{font-size:12px;padding:7px 4px}}
